@@ -60,7 +60,7 @@ Before running the project, install:
 Open your terminal and execute:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone 
 ```
 
 ### Step 2: Open the Project in VS Code
