@@ -2,7 +2,6 @@
 import os
 import sys
 
-# Add src directory to Python path
 sys.path.append(os.path.join(os.path.dirname(__file__), "src"))
 
 from data_loader import load_dataset, CLASS_NAMES
@@ -28,7 +27,6 @@ def main():
 
     plot_training_history(history)
 
-    # Save trained model
     os.makedirs("models", exist_ok=True)
     model.save("models/cnn_model.keras")
 

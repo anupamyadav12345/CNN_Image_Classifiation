@@ -33,7 +33,6 @@ def train_model(x_train, y_train, x_val, y_val):
 
 
 def plot_training_history(history):
-    # Accuracy graph
     plt.figure(figsize=(8, 5))
     plt.plot(history.history["accuracy"], label="Training Accuracy")
     plt.plot(history.history["val_accuracy"], label="Validation Accuracy")
@@ -45,7 +44,6 @@ def plot_training_history(history):
     plt.savefig("training_accuracy.png")
     plt.show()
 
-    # Loss graph
     plt.figure(figsize=(8, 5))
     plt.plot(history.history["loss"], label="Training Loss")
     plt.plot(history.history["val_loss"], label="Validation Loss")

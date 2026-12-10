@@ -15,11 +15,9 @@ def evaluate_model(model, x_test, y_test, class_names):
     print("\nTest Loss:", test_loss)
     print("Test Accuracy:", test_accuracy)
 
-    # Make predictions
     predictions = model.predict(x_test)
     predicted_classes = predictions.argmax(axis=1)
 
-    # Classification report
     report = classification_report(
         y_test,
         predicted_classes,
@@ -29,13 +27,11 @@ def evaluate_model(model, x_test, y_test, class_names):
     print("\nClassification Report:")
     print(report)
 
-    # Save classification report
     with open("results/classification_report.txt", "w") as file:
         file.write(f"Test Loss: {test_loss}\n")
         file.write(f"Test Accuracy: {test_accuracy}\n\n")
         file.write(report)
 
-    # Confusion matrix
     cm = confusion_matrix(y_test, predicted_classes)
 
     plt.figure(figsize=(10, 8))
